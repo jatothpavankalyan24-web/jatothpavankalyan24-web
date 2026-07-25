@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&width=435&lines=Hey%2C+I'm+PavanKalyan+👋)](https://git.io/typing-svg)
 
-2nd year B.Tech IT student, currently into AI/ML, Java,
+3rd year B.Tech IT student, currently into AI/ML, Java,
 
 ---
 
