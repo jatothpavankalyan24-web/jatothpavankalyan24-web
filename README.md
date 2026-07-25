@@ -23,7 +23,7 @@
 2021 – 2024
 
 **B.Tech Information Technology**
-2nd Year | 2024 – 2028
+3rd Year | 2024 – 2028
 
 ---
 
